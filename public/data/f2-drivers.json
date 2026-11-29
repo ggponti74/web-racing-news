@@ -7,37 +7,37 @@
   {
     "position": 2,
     "name": "N. Tsolov",
-    "points": 200
+    "points": 205
   },
   {
     "position": 3,
     "name": "A. Dunne",
-    "points": 189
+    "points": 193
   },
   {
     "position": 4,
     "name": "G. Mini",
-    "points": 163
+    "points": 165
   },
   {
     "position": 5,
+    "name": "N. Leon",
+    "points": 139
+  },
+  {
+    "position": 6,
     "name": "D. Beganovic",
     "points": 137
   },
   {
-    "position": 6,
-    "name": "N. Leon",
-    "points": 133
-  },
-  {
     "position": 7,
     "name": "M. Stenshorne",
-    "points": 107
+    "points": 118
   },
   {
     "position": 8,
     "name": "J. Dürksen",
-    "points": 90
+    "points": 98
   },
   {
     "position": 9,
@@ -62,17 +62,17 @@
   {
     "position": 13,
     "name": "R. Villagomez",
-    "points": 42
+    "points": 43
   },
   {
     "position": 14,
-    "name": "J. Bennett",
-    "points": 38
+    "name": "O. Goethe",
+    "points": 40
   },
   {
     "position": 15,
-    "name": "O. Goethe",
-    "points": 37
+    "name": "J. Bennett",
+    "points": 38
   },
   {
     "position": 16,
@@ -113,5 +113,20 @@
     "position": 23,
     "name": "H. Yamakoshi",
     "points": 2
+  },
+  {
+    "position": 24,
+    "name": "N. Lacorte",
+    "points": 0
+  },
+  {
+    "position": 25,
+    "name": "U. Ugochukwu",
+    "points": 0
+  },
+  {
+    "position": 26,
+    "name": "N. Pino",
+    "points": 0
   }
 ]
