@@ -133,5 +133,20 @@
     ],
     "iso": "USA",
     "fetchedAt": "2026-11-08T20:31:03.919Z"
+  },
+  "Abu Dhabi, UAE": {
+    "cityCenter": [
+      54.377438,
+      24.453524
+    ],
+    "boundaryType": "country",
+    "boundaryBbox": [
+      39.377438,
+      9.453524000000002,
+      69.377438,
+      39.453524
+    ],
+    "iso": "ARE",
+    "fetchedAt": "2026-11-29T22:42:30.560Z"
   }
 }
