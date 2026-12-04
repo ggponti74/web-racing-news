@@ -108,9 +108,7 @@ export function ArticleReader({ article, onClose, onPrev, onNext }) {
 </div>
       <div class="article-reader-content">
         <h1>{article.title}</h1>
-        {article.source && (
-          <div class="article-reader-source">{article.source}</div>
-        )}
+        <div class="article-reader-source">{article.source}</div>
         <div class="article-reader-body">
           {article.excerpt
             .split(/\n\s*\n/)
