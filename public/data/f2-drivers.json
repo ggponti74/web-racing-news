@@ -2,7 +2,7 @@
   {
     "position": 1,
     "name": "A. Dunne",
-    "points": 237
+    "points": 242
   },
   {
     "position": 2,
@@ -22,12 +22,12 @@
   {
     "position": 5,
     "name": "N. Leon",
-    "points": 166
+    "points": 168
   },
   {
     "position": 6,
     "name": "D. Beganovic",
-    "points": 159
+    "points": 161
   },
   {
     "position": 7,
@@ -36,13 +36,13 @@
   },
   {
     "position": 8,
-    "name": "J. Dürksen",
-    "points": 105
+    "name": "L. van Hoepen",
+    "points": 106
   },
   {
     "position": 9,
-    "name": "L. van Hoepen",
-    "points": 104
+    "name": "J. Dürksen",
+    "points": 105
   },
   {
     "position": 10,
@@ -52,12 +52,12 @@
   {
     "position": 11,
     "name": "R. Miyata",
-    "points": 85
+    "points": 86
   },
   {
     "position": 12,
     "name": "T. Inthraphuvasak",
-    "points": 75
+    "points": 77
   },
   {
     "position": 13,
@@ -67,12 +67,12 @@
   {
     "position": 14,
     "name": "J. Bennett",
-    "points": 48
+    "points": 50
   },
   {
     "position": 15,
     "name": "R. Villagomez",
-    "points": 43
+    "points": 44
   },
   {
     "position": 16,
@@ -82,7 +82,7 @@
   {
     "position": 17,
     "name": "S. Montoya",
-    "points": 33
+    "points": 34
   },
   {
     "position": 18,
@@ -96,32 +96,32 @@
   },
   {
     "position": 20,
-    "name": "U. Ugochukwu",
-    "points": 21
-  },
-  {
-    "position": 21,
     "name": "M. Boya",
     "points": 21
   },
   {
-    "position": 22,
+    "position": 21,
     "name": "N. Varrone",
     "points": 15
   },
   {
-    "position": 23,
+    "position": 22,
     "name": "C. Shields",
     "points": 10
   },
   {
-    "position": 24,
+    "position": 23,
     "name": "F. Slater",
-    "points": 6
+    "points": 7
+  },
+  {
+    "position": 24,
+    "name": "H. Yamakoshi",
+    "points": 2
   },
   {
     "position": 25,
-    "name": "H. Yamakoshi",
+    "name": "U. Ugochukwu",
     "points": 2
   },
   {
