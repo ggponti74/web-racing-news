@@ -24,8 +24,8 @@ jobs:
       - name: Scrape F1 News
         run: node ./scripts/scrape-f1-news.mjs
       - name: Scrape F1 Schedule
-        run: node ./scripts/scrape-f1-next-race.mjs
-      - name: Scrape F2 News
+#        run: node ./scripts/scrape-f1-next-race.mjs
+#      - name: Scrape F2 News
         run: node ./scripts/scrape-f2-news.mjs
       - name: Scrape F2 Schedule
         run: node ./scripts/scrape-f2-next-race.mjs
